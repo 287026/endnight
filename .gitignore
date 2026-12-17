@@ -1,0 +1,28 @@
+# 前端依赖与构建产物
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# 后端构建产物
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 日志与运行时文件
+*.log
+uploads/
+
+# 本地配置与密钥
+.env
+.env.*
+application-local.yml
+application-local.properties
